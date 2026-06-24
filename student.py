@@ -39,12 +39,12 @@ def main():
 
         if choice == 1:
             name = input("Enter student name = ").strip().lower()
-            grade = int(input("Enter student marks = "))
+            grade = float(input("Enter student marks = "))
             add_student(name, grade)
 
         elif choice == 2:
             name = input("Enter student name = ").strip().lower()
-            grade = int(input("Enter new marks = "))
+            grade = float(input("Enter new marks = "))
             update_student(name, grade)
 
         elif choice == 3:
@@ -61,4 +61,4 @@ def main():
         else:
             print("Invalid Choice")
 
-main()
+main()  
